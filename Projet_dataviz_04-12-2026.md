@@ -6,11 +6,11 @@ Données : Our World in Data, jeu owid-co2-data (licence CC BY), année 2024. La
 
 Sans règles :
 
-![Totaux, sans règles](figures/1a_total_sans_regles.png)
+![Totaux, sans règles](images/1a_total_sans_regles.png)
 
 Règles appliquées :
 
-![Totaux, règles appliquées](figures/1b_total_regles.png)
+![Totaux, règles appliquées](images/1b_total_regles.png)
 
 La Chine émet plus que les États-Unis, l'Inde et la Russie réunis.
 
@@ -18,11 +18,11 @@ La Chine émet plus que les États-Unis, l'Inde et la Russie réunis.
 
 Sans règles :
 
-![Par habitant, sans règles](figures/2a_habitant_sans_regles.png)
+![Par habitant, sans règles](images/2a_habitant_sans_regles.png)
 
 Règles appliquées :
 
-![Par habitant, règles appliquées](figures/2b_habitant_regles.png)
+![Par habitant, règles appliquées](images/2b_habitant_regles.png)
 
 Le Qatar est en tête avec 33,2 t par habitant, contre 4,7 t en moyenne mondiale.
 
